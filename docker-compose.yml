@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  investment_portfolio-tracker-frontend:
+    image: investment-tracker-frontend:first
+    ports:
+      - "5173:5173"
+    depends_on:
+      - investmentPortolioTracker-backend
+
+  investmentPortolioTracker-backend:
+    image: investment-tracker:six
+    ports:
+      - "8080:8080"
